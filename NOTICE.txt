@@ -1,0 +1,9 @@
+Orvène is a fictional storefront. All prices, sizes, commissions and order confirmations are demonstrations.
+
+The interactive garment rail incorporates an adaptation of Product Rail Gallery by DHxWhy.
+Original component and author link: https://21st.dev/@dhxwhy/components/product-rail-gallery
+The component was accessed via the 21st.dev official integration. All rights in the underlying
+component remain with their respective owners. This store does not include the original demo
+photography, site screenshots or demo layout. This notice does not itself grant any license; the underlying component is MIT-licensed. See LICENSES/PRODUCT-RAIL-MIT.txt for its permission notice.
+
+Third-party software and font notices follow.

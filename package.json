@@ -1,0 +1,18 @@
+{
+  "name": "orvene-crosswind",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@fontsource/instrument-serif": "^5.2.5",
+    "@fontsource-variable/manrope": "^5.2.5"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
